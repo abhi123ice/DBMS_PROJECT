@@ -1,0 +1,21 @@
+# Environment files with secrets
+.env
+firebase-credentials.json
+*.json
+
+# Build artifacts
+server
+server.exe
+chat-server
+
+# Go
+*.test
+*.out
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
